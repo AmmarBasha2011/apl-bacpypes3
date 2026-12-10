@@ -3,7 +3,7 @@
  "package": "bacpypes3",
  "version": "1.0.0",
  "title": "مكتبة bacpypes3 للغة APL",
- "description": "مكتبة bacpypes3 للغة APL. كلمات عربية للغة APL تلف حزمة bacpypes3.",
+ "description": "بروتوكول BACnet للتحكم في المباني بأسماء عربية: إضافة الكائنات وإغلاق التطبيق.",
  "entry": "bacpypes3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
